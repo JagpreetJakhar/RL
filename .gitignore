@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.cache/
+wandb/
+mlruns/
+mlartifacts/
+models/
+data/
+.DS_STORE
+.env
+
